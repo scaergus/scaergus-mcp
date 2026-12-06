@@ -1,0 +1,44 @@
+{
+  "name": "scaergus-mcp",
+  "version": "1.0.0",
+  "description": "Read-only Model Context Protocol (MCP) server for Scaergus: local PII and secret redaction, SSRF URL verification, verified AI agent catalog lookup, and Solana Mainnet SPL quota inspection.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "scaergus-mcp": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "homepage": "https://scaergus.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/scaergus/scaergus-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/scaergus/scaergus-mcp/issues"
+  },
+  "engines": {
+    "node": ">=20.18.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "start": "node ./dist/cli.js"
+  },
+  "dependencies": {
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.4"
+  }
+}
